@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="species_array">
+        <item>Lion</item>
+        <item>Parrot</item>
+        <item>Elephant</item>
+    </string-array>
+</resources>

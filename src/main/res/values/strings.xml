@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Zoo exercise</string>
+    <string name="add_animal">Add Animal</string>
+    <string name="view_all_animals">View All Animals</string>
+    <string name="welcome_to_the_virtual_zoo_please_select_from_the_options_below">Welcome to the Virtual Zoo! Please select from the options below.</string>
+    <string name="erie_virtual_zoo">Erie Virtual Zoo</string>
+    <string name="about_the_zoo">About the Zoo</string>
+</resources>
